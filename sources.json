@@ -1,0 +1,8 @@
+[
+  {"name": "OpenAI", "type": "primary", "lang": "en", "url": "https://openai.com/news/rss.xml"},
+  {"name": "Anthropic", "type": "primary", "lang": "en", "url": "https://www.anthropic.com/news/rss.xml"},
+  {"name": "Google DeepMind", "type": "primary", "lang": "en", "url": "https://deepmind.google/blog/rss.xml"},
+  {"name": "Hugging Face", "type": "primary", "lang": "en", "url": "https://huggingface.co/blog/feed.xml"},
+  {"name": "ITmedia AI+", "type": "secondary", "lang": "ja", "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"},
+  {"name": "Publickey", "type": "secondary", "lang": "ja", "url": "https://www.publickey1.jp/atom.xml"}
+]
