@@ -1,0 +1,259 @@
+{
+  "date": "2026-11-27",
+  "articles": [
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIリスク監査の実施、わずか5.7％　内部監査が追い付かない「もう一つのリスク」とは？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
+      "published": "2026-11-27T10:50+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始　その内容とは？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
+      "published": "2026-11-27T09:45+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIエージェントの行動が「適切か暴走か」をどう見極める？　Googleが明かすテストの盲点",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html",
+      "published": "2026-11-27T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「コスト削減」の“次”の成果、どう設定する？　ビジネス変革に結び付けるための「期待の中身」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news025.html",
+      "published": "2026-11-27T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "生成AI登場で人員増えた部門、減った部門は？　デロイト調査",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/27/2000003505/",
+      "published": "2026-11-27T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "アマダと日立、AIエージェントのPoCで効果確認 フィジカルAIの現場実装へ",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html",
+      "published": "2026-11-27T07:30+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
+      "url": "https://www.publickey1.jp/blog/26/post_311.html",
+      "published": "2026-11-27T00:50+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
+      "url": "https://www.publickey1.jp/blog/26/post_310.html",
+      "published": "2026-11-27T00:47+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定",
+      "url": "https://www.publickey1.jp/blog/26/aiai_1.html",
+      "published": "2026-11-27T00:45+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "さくらインターネット、AWSやAzureなど他クラウドでバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表",
+      "url": "https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html",
+      "published": "2026-11-27T00:42+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "published": "2026-11-26T20:37+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「Gemini 4 Neon」が実際の標高データからスキーシミュレーターを開発――Google公式が勧める利用例まとめ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003494/",
+      "published": "2026-11-26T18:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Obsidian公式の「エージェント向け」スキル集が登場　Vault操作法とファイル形式をひとまとめに",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003470/",
+      "published": "2026-11-26T17:06+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "GPT-6.2の使用量「誤って割引されていた」　修正後はAstraで上限に40％早く達する見込み",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/",
+      "published": "2026-11-26T16:43+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "飲食店の“AI商品画像”は景品表示法違反にならないの？　弁護士の見解",
+      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003447/",
+      "published": "2026-11-26T16:06+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "家計データをなぜ「Muse」「ChatGPT」に渡すのか？　マネーフォワードに聞いた狙いと安全策",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003490/",
+      "published": "2026-11-26T15:09+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「Claude Duet」日本でも開始　AnthropicのAIエージェント、研究プレビューを米国外に拡大",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/",
+      "published": "2026-11-26T14:09+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "published": "2026-11-26T14:05+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "脆弱性の発見数、1年で2倍超　Microsoft製品も月100件から1000件超に……AIで一変",
+      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003446/",
+      "published": "2026-11-26T14:04+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Character.AIのチャット履歴競売に41州とワシントンD.C.が異議　未成年者の約210万アカウント分も対象",
+      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003479/",
+      "published": "2026-11-26T13:32+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "旅行会社に残る価値は？　生成AIに「旅の相談」が当たり前の今、業界の生存戦略",
+      "url": "https://www.itmedia.co.jp/business/articles/2611/26/news033.html",
+      "published": "2026-11-26T12:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "GitHubに「人には見えない隠し文字」　小型AIの操作狙うものも……1億4500万件を調査",
+      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003460/",
+      "published": "2026-11-26T12:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AnthropicのアモデイCEO、「人間の自由意志をAIに明け渡す」考えを否定　AI企業間で議論",
+      "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003473/",
+      "published": "2026-11-26T11:24+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "published": "2026-11-26T09:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "図面を探す時間から技能を伝える時間へ、AI活用で業務効率化を進める空研工業",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/26/news014.html",
+      "published": "2026-11-26T09:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "国内造船業再生の鍵はフィジカルAI、デジタルシップヤード開発の現状を知る",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/26/news018.html",
+      "published": "2026-11-26T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "管理職の約7割が黙認するシャドーAIの現実　「相談すると禁止されそう」「承認が遅い」",
+      "url": "https://kn.itmedia.co.jp/kn/article/2611/26/2000003428/",
+      "published": "2026-11-26T07:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Where scientists draw the line on AI agents",
+      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "published": "2026-11-26T03:52+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
+      "url": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
+      "published": "2026-11-26T00:29+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース",
+      "url": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
+      "published": "2026-11-26T00:27+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "An Indic Voice Agent with CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "published": "2026-11-25T19:22+09:00"
+    }
+  ],
+  "errors": [
+    {
+      "source": "Anthropic",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    }
+  ]
+}
