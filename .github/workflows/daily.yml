@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write   # data/ を保存するため
+  actions: read      # 作成したページを公開ステップが探すため
   pages: write
   id-token: write
 
