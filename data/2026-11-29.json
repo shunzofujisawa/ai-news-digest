@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-29",
+  "articles": [
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "published": "2026-11-29T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "published": "2026-11-29T08:00+09:00"
+    }
+  ],
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+    }
+  ]
+}
