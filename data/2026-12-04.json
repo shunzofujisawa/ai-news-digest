@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "published": "2026-12-04T00:55+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+      "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+      "published": "2026-12-04T00:34+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+      "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+      "published": "2026-12-04T00:29+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "published": "2026-12-03T23:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published": "2026-12-03T21:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+      "published": "2026-12-03T17:44+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "published": "2026-12-03T17:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published": "2026-12-03T14:01+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
+      "published": "2026-12-03T14:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+      "published": "2026-12-03T13:06+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
+      "published": "2026-12-03T13:01+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
+      "published": "2026-12-03T12:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「Creo」と「Onshape」はどう進化する？　PTCが設計支援AI機能を拡充",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html",
+      "published": "2026-12-03T10:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "6割超の本番AI、KPIを達成できていなかった　IDC調査",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
+      "published": "2026-12-03T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「最大の敵はスプレッドシート」、Wrikeが示す自律AIとSPMによる製造現場の刷新",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news039.html",
+      "published": "2026-12-03T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？　第三者機関が評価を公開",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/",
+      "published": "2026-12-03T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "半導体開発サイクルを半減へ　アプライドマテリアルズが「EPIC」で挑む革新",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news046.html",
+      "published": "2026-12-03T07:30+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ソニーは「プロ文系」、NECは「異動できる人」を重宝　AI時代に必須な“小さな学び直し”",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/03/news017.html",
+      "published": "2026-12-03T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "データセンターで“爆もうけ”　住友電工・古河電工・フジクラが上期「過去最高益」　決算比較で分かった“稼ぎ方”",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/03/news008.html",
+      "published": "2026-12-03T07:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-03T05:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-03T05:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「外部AIにデータが漏れない」　オンデバイスAIをiPhoneアプリに実装する数行のコード",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news005.html",
+      "published": "2026-12-03T05:00+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+      "published": "2026-12-03T00:55+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "published": "2026-12-03T00:53+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published": "2026-12-03T00:06+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "published": "2026-12-02T17:30+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T17:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+      "published": "2026-12-02T17:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表　「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+      "published": "2026-12-02T16:56+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+      "published": "2026-12-02T15:21+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "published": "2026-12-02T14:32+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AWSからオープンモデル「Amazon Ergo」登場　ねらうは“中国の牙城”切り崩し？",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
+      "published": "2026-12-02T14:02+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
+      "published": "2026-12-02T13:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published": "2026-12-02T10:05+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "published": "2026-12-02T09:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "published": "2026-12-02T09:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "2026-12-02T09:00+09:00"
+    },
+    {
+      "source": "Anthropic",
+      "type": "primary",
+      "lang": "en",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T09:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "published": "2026-12-02T09:00+09:00"
+    }
+  ],
+  "errors": []
+}
