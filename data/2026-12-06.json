@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-06",
+  "articles": [
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "published": "2026-12-06T07:42+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05T18:00+09:00"
+    },
+    {
+      "source": "Anthropic",
+      "type": "primary",
+      "lang": "en",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published": "2026-12-05T09:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+      "published": "2026-12-05T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "published": "2026-12-05T07:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published": "2026-12-05T01:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published": "2026-12-05T00:30+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+      "published": "2026-12-04T16:36+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+      "published": "2026-12-04T16:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+      "published": "2026-12-04T15:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "published": "2026-12-04T14:08+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+      "published": "2026-12-04T13:30+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+      "published": "2026-12-04T12:49+09:00"
+    }
+  ],
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+    }
+  ]
+}
