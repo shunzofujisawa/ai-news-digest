@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+      "published": "2026-12-07T09:47+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+      "published": "2026-12-07T09:45+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+      "published": "2026-12-07T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「書ける言語」はもう武器にならない？　元ニコ動のエンジニアが語るAI時代の生存戦略",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+      "published": "2026-12-07T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」　“脱JTC”目指すユニークなDX戦略とは？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+      "published": "2026-12-07T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "銀行の厳しい統制下でもAIアプリを4カ月で開発　開発期間50％減、中国銀行の内製開発戦略",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
+      "published": "2026-12-07T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない　IDCがAWSの発表を分析",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+      "published": "2026-12-07T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Claude Code「今後確認しない」の意外なワナ　公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+      "published": "2026-12-07T05:00+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
+      "url": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
+      "published": "2026-12-07T01:01+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+      "published": "2026-12-07T00:58+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+      "published": "2026-12-06T15:38+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "published": "2026-12-06T07:42+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05T18:00+09:00"
+    }
+  ],
+  "errors": []
+}
