@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-09",
+  "articles": [
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
+      "published": "2026-12-09T13:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に　プロのニーズに対応",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
+      "published": "2026-12-09T12:54+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "published": "2026-12-09T12:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "published": "2026-12-09T12:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Gemini Notebookに「マンガ作成機能」　絵柄の指定可能、生成後の修正も　Nano Banana 3活用",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
+      "published": "2026-12-09T11:39+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "“ChatGPT専用メアド”取得可能に　「dots」が送受信を代理　有料ユーザー向け",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/",
+      "published": "2026-12-09T11:29+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "published": "2026-12-09T08:45+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
+      "published": "2026-12-09T08:15+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/",
+      "published": "2026-12-09T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Anthropic、「Claude」での暗号解読を禁止",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+      "published": "2026-12-09T07:32+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIエージェントで99％が“ヒヤリハット”経験　見直すべき4つの論点",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003826/",
+      "published": "2026-12-09T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で　日本でも広がる「AI駆動開発」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
+      "published": "2026-12-09T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "生成AIの業務効率化に2.3倍の差　鍵は社内情報の信頼性、適切な体制がある企業はたった6.4％",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003824/",
+      "published": "2026-12-09T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIの機能がすぐ変わり、マニュアル更新が追い付きません……どうしたらいい？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news049.html",
+      "published": "2026-12-09T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "API料金は「最大80倍」の差　ChatGPT、Gemini、Claudeの各モデルをどう使い分ける？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003831/",
+      "published": "2026-12-09T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言　2027年上半期の法制化を要請",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
+      "published": "2026-12-09T06:53+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "半導体は15兆円、AI拠点も1000万キロワット追加へ　高市政権が示す「成長戦略」の勝ち筋",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
+      "published": "2026-12-09T06:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "published": "2026-12-09T05:06+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "2026-12-09T03:00+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
+      "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
+      "published": "2026-12-09T00:04+09:00"
+    },
+    {
+      "source": "Google DeepMind",
+      "type": "primary",
+      "lang": "en",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "published": "2026-12-08T23:20+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴　「Grokがペイウォールを回避して記事を出力」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+      "published": "2026-12-08T22:34+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」　人間の関与度を示す「Liner Notes」導入へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+      "published": "2026-12-08T21:30+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足　「サイロ間の連携に過ぎない」とObsidianが反論",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003835/",
+      "published": "2026-12-08T17:39+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published": "2026-12-08T17:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published": "2026-12-08T14:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "published": "2026-12-08T09:00+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+      "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+      "published": "2026-12-08T00:16+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
+      "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+      "published": "2026-12-08T00:14+09:00"
+    }
+  ],
+  "errors": []
+}
