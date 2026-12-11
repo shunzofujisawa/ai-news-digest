@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "published": "2026-12-11T19:05+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "published": "2026-12-11T18:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "published": "2026-12-11T16:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "published": "2026-12-11T16:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "published": "2026-12-11T12:32+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+      "published": "2026-12-11T12:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
+      "published": "2026-12-11T11:40+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+      "published": "2026-12-11T11:14+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+      "published": "2026-12-11T09:38+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+      "published": "2026-12-11T08:27+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "現場は「もうクタクタ」　サイバー防御、AI時代にどう見直す？　OpenAIと国内IT大手が示す対策",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
+      "published": "2026-12-11T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "アタックサーフェス管理市場が56.7％増　ITRが指摘する「可視化の次」の役割",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
+      "published": "2026-12-11T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
+      "published": "2026-12-11T07:11+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒　上司はどう対応すべき？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html",
+      "published": "2026-12-11T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "なぜ、リスクを把握していても生データを入力するのか？　生成AI利用に関する実態調査",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html",
+      "published": "2026-12-11T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」　OpenAI自ら算出",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
+      "published": "2026-12-11T07:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "published": "2026-12-11T04:15+09:00"
+    },
+    {
+      "source": "Google DeepMind",
+      "type": "primary",
+      "lang": "en",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "published": "2026-12-11T02:06+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "published": "2026-12-11T00:05+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published": "2026-12-11T00:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "published": "2026-12-10T23:00+09:00"
+    },
+    {
+      "source": "Google DeepMind",
+      "type": "primary",
+      "lang": "en",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "published": "2026-12-10T22:59+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "published": "2026-12-10T21:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "published": "2026-12-10T18:18+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "published": "2026-12-10T18:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "published": "2026-12-10T17:15+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published": "2026-12-10T17:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日までの試験提供",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+      "published": "2026-12-10T13:33+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「AIエージェント」を他社はどう生かしている？　全国62事例の「用途＆サービス名」Excelリスト",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+      "published": "2026-12-10T13:00+09:00"
+    },
+    {
+      "source": "Anthropic",
+      "type": "primary",
+      "lang": "en",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "published": "2026-12-10T09:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "published": "2026-12-10T09:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "published": "2026-12-10T09:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "published": "2026-12-10T09:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published": "2026-12-10T04:14+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "2026-12-10T03:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published": "2026-12-10T02:04+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published": "2026-12-10T01:00+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+      "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+      "published": "2026-12-10T00:50+09:00"
+    }
+  ],
+  "errors": []
+}
