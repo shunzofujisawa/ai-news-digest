@@ -2,6 +2,150 @@
   "date": "2026-12-16",
   "articles": [
     {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+      "published": "2026-12-16T16:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "published": "2026-12-16T12:29+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+      "published": "2026-12-16T12:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+      "published": "2026-12-16T11:22+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+      "published": "2026-12-16T10:39+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Google、判断特化型AI「Gemini Decision 2」発表　料金据え置きで精度向上、処理時間は約4割短縮",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+      "published": "2026-12-16T09:53+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+      "published": "2026-12-16T08:22+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "アクセンチュアが指摘する「既存業務のAI化」の限界　業務をどう“作り直す”？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
+      "published": "2026-12-16T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+      "published": "2026-12-16T07:37+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "NECの「AI社員」、4カ月で約200体に　AI自律型組織をどう統制している？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html",
+      "published": "2026-12-16T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "安く速くなるはずのAI開発　なぜ、見積もりが「昨年と変わらない」のか？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news006.html",
+      "published": "2026-12-16T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIで若手の雇用が「19％減」　DeNAデザイン責任者が語る、生き残る人の条件",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/16/news060.html",
+      "published": "2026-12-16T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "OpenAI、国家サイバー統括室とセキュリティで協力　AIの悪用動向やゼロデイ脆弱性を共有",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
+      "published": "2026-12-16T06:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "【Pythonで学ぶデータ分析】二元配置分散分析をベイズ統計で行う ～ 他者の意見と事前知識は判断にどう影響するのか？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news016.html",
+      "published": "2026-12-16T05:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published": "2026-12-16T03:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published": "2026-12-16T03:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published": "2026-12-16T03:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published": "2026-12-16T00:47+09:00"
+    },
+    {
       "source": "Hugging Face",
       "type": "primary",
       "lang": "en",
@@ -32,6 +176,14 @@
       "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
       "published": "2026-12-15T17:04+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published": "2026-12-15T17:00+09:00"
     },
     {
       "source": "ITmedia AI+",
@@ -82,44 +234,36 @@
       "published": "2026-12-15T12:45+09:00"
     },
     {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
-      "published": "2026-12-15T12:00+09:00"
+      "source": "Anthropic",
+      "type": "primary",
+      "lang": "en",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published": "2026-12-15T09:00+09:00"
     },
     {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "Claudeで「自分用スマホウィジェット」すぐ作れる　iPhone、Android対応",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
-      "published": "2026-12-15T11:42+09:00"
+      "source": "Anthropic",
+      "type": "primary",
+      "lang": "en",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "published": "2026-12-15T09:00+09:00"
     },
     {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "Google、Muse対抗「Geminiエージェント」無料公開　日本はまだ　既存の「Tasks」と違いは",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
-      "published": "2026-12-15T10:35+09:00"
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "published": "2026-12-15T09:00+09:00"
     },
     {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
-      "published": "2026-12-15T07:25+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
-      "published": "2026-12-15T06:49+09:00"
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published": "2026-12-15T09:00+09:00"
     },
     {
       "source": "OpenAI",
@@ -168,103 +312,12 @@
       "title": "Preserving human understanding in the age of superintelligence",
       "url": "https://openai.com/index/preserving-human-understanding",
       "published": "2026-12-14T21:00+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
-      "published": "2026-12-14T17:30+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
-      "published": "2026-12-14T14:20+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "AIが性能を確かめながらCADを修正",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
-      "published": "2026-12-14T14:00+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "「Instagram」「Muse」などで障害か　不具合の報告相次ぐ",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
-      "published": "2026-12-14T13:56+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
-      "published": "2026-12-14T13:14+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
-      "published": "2026-12-14T12:00+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
-      "published": "2026-12-14T11:31+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ　第三者機関の性能評価は",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
-      "published": "2026-12-14T09:21+09:00"
-    },
-    {
-      "source": "OpenAI",
-      "type": "primary",
-      "lang": "en",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "published": "2026-12-14T09:00+09:00"
-    },
-    {
-      "source": "OpenAI",
-      "type": "primary",
-      "lang": "en",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "published": "2026-12-14T09:00+09:00"
-    },
-    {
-      "source": "OpenAI",
-      "type": "primary",
-      "lang": "en",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "published": "2026-12-14T09:00+09:00"
-    },
-    {
-      "source": "ITmedia AI+",
-      "type": "secondary",
-      "lang": "ja",
-      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
-      "published": "2026-12-14T07:52+09:00"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+    }
+  ]
 }
