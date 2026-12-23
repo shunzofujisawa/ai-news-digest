@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-23",
+  "articles": [
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+      "published": "2026-12-23T09:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+      "published": "2026-12-23T09:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "published": "2026-12-23T08:39+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+      "published": "2026-12-23T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "問うべきは「AIを信頼できるか」ではない　AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+      "published": "2026-12-23T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "published": "2026-12-23T07:01+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「人間は作業禁止」の企業現る　「3つの仕事」以外はAIで　国内AI開発企業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
+      "published": "2026-12-23T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "鴻池組、音声AIで仕上検査を33％短縮　自社の現場用語を辞書化し「言い方のクセ」を吸収",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
+      "published": "2026-12-23T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "“AI覆面調査員”が探るサイバー犯罪者取引　横浜国大セキュリティ研究で見えた闇市場の実態",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+      "published": "2026-12-23T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "データセンターのために「人工太陽」をつくるのか？　細田守監督と核融合ベンチャーCEOが描く、人類の次章",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+      "published": "2026-12-23T07:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-23T04:00+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+      "published": "2026-12-23T00:27+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T21:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+      "published": "2026-12-22T14:06+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「Claude Codeを使いこなす社内FDE」を育てるには？　具体策をまとめた無料資料",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
+      "published": "2026-12-22T13:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+      "published": "2026-12-22T12:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
+      "published": "2026-12-22T12:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+      "published": "2026-12-22T11:28+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+      "published": "2026-12-22T11:28+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+      "published": "2026-12-22T11:25+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+      "published": "2026-12-22T11:14+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "published": "2026-12-22T10:31+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表　出力トークン節約でも「Mythos」「Titanium」超えうたう",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+      "published": "2026-12-22T09:30+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published": "2026-12-22T09:00+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published": "2026-12-22T03:12+09:00"
+    },
+    {
+      "source": "Hugging Face",
+      "type": "primary",
+      "lang": "en",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published": "2026-12-22T02:08+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "published": "2026-12-22T00:05+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published": "2026-12-21T23:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published": "2026-12-21T15:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published": "2026-12-21T14:44+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "published": "2026-12-21T11:30+09:00"
+    }
+  ],
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+    }
+  ]
+}
