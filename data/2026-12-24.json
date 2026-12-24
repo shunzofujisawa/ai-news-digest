@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "published": "2026-12-24T09:40+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+      "published": "2026-12-24T09:30+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "published": "2026-12-24T09:23+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+      "published": "2026-12-24T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+      "published": "2026-12-24T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+      "published": "2026-12-24T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+      "published": "2026-12-24T07:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "published": "2026-12-24T07:00+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+      "published": "2026-12-24T00:37+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
+      "published": "2026-12-23T18:22+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
+      "published": "2026-12-23T17:50+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "個人向けAI「Muse」、日本では何に使われている？　上位3つの用途は",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
+      "published": "2026-12-23T16:33+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ　freeeなど7社と連携",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+      "published": "2026-12-23T16:23+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
+      "published": "2026-12-23T16:19+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+      "published": "2026-12-23T11:16+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
+      "published": "2026-12-23T10:55+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "published": "2026-12-23T09:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+      "published": "2026-12-23T09:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+      "published": "2026-12-23T09:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "published": "2026-12-23T08:39+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+      "published": "2026-12-23T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "問うべきは「AIを信頼できるか」ではない　AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+      "published": "2026-12-23T08:00+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-23T04:00+09:00"
+    },
+    {
+      "source": "Publickey",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+      "published": "2026-12-23T00:27+09:00"
+    },
+    {
+      "source": "OpenAI",
+      "type": "primary",
+      "lang": "en",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T21:00+09:00"
+    }
+  ],
+  "errors": [
+    {
+      "source": "Google DeepMind",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+    }
+  ]
+}
