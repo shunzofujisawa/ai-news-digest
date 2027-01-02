@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "published": "2027-01-02T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "published": "2027-01-02T05:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "published": "2027-01-01T08:00+09:00"
+    },
+    {
+      "source": "ITmedia AI+",
+      "type": "secondary",
+      "lang": "ja",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "published": "2026-12-31T12:00+09:00"
+    }
+  ],
+  "errors": []
+}
